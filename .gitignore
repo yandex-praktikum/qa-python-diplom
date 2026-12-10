@@ -1,0 +1,6 @@
+__pycache__
+.pytest_cache
+.vscode
+allure_results
+allure_report
+.DS_Store
